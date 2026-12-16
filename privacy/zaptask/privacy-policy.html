@@ -13,9 +13,9 @@
 <h1>Privacy Policy</h1>
 <p class="meta">App: <strong>Zaptask – Phone Automation</strong> (Android, package <code>com.zaptask.app</code>)<br>
 Developer: Pixelaqua<br>
-Last updated: 16 December 2026</p>
+Last updated: 16 December 2026 (ads added)</p>
 
-<p>Zaptask runs automations that you create or choose from its library: when something happens on your phone (a time, a place, a Wi-Fi network, a charger, a temperature, a web request) it performs the actions you picked. Automations, saved places, settings and logs are stored on your phone. There is no account and no Zaptask server. Data leaves your phone only when an automation that you build or import sends it, as described below.</p>
+<p>Zaptask runs automations that you create or choose from its library: when something happens on your phone (a time, a place, a Wi-Fi network, a charger, a temperature, a web request) it performs the actions you picked. Automations, saved places, settings and logs are stored on your phone. There is no account and no Zaptask server. Data leaves your phone only when an automation that you build or import sends it, or through the advertising service described in section 5.</p>
 
 <h2>1. What stays on your phone</h2>
 <ul>
@@ -36,7 +36,8 @@ Last updated: 16 December 2026</p>
 <li><strong>Do Not Disturb access, modify system settings (optional):</strong> so automations can change sound mode, brightness and similar settings.</li>
 <li><strong>Bluetooth, battery, Wi-Fi and network state, boot, foreground service, alarms and vibration:</strong> to start automations on those events and keep the background listener running.</li>
 <li><strong>Battery and system temperature:</strong> read on the device for the heat alerts. Nothing is uploaded.</li>
-<li><strong>Internet:</strong> only for web requests, webhooks, smart-home calls, AI calls and catalogs that you set up.</li>
+<li><strong>Internet:</strong> for web requests, webhooks, smart-home calls, AI calls and catalogs that you set up, and to load ads.</li>
+<li><strong>Advertising ID:</strong> used by the Google advertising SDK to show and measure ads. You can reset or delete it in Android settings.</li>
 </ul>
 
 <h2>3. Data sent to other services (only if you set it up)</h2>
@@ -54,20 +55,27 @@ Last updated: 16 December 2026</p>
 </ul>
 
 <h2>5. Advertising</h2>
-<p>The current version of Zaptask does not include an advertising SDK and does not show ads. If ads are added in a future version, this policy will be updated before release to describe the ad service, the data it may collect and the consent choices you have.</p>
+<p>Zaptask is free. To help pay for continued development it shows <strong>a few ads</strong> with <strong>Google AdMob</strong> (Google Mobile Ads SDK): a small banner on the Home and Library screens and, rarely, a full-screen ad after you save a new automation. Ads are never shown while an automation runs, in the editor, in scenes, in notifications or from the widget, shortcuts or floating button. To show and measure ads, Google and its partners may collect and use:</p>
+<ul>
+<li>Advertising ID, IP address and approximate location derived from it;</li>
+<li>device and app information (model, OS version, app version, language, time zone, network type);</li>
+<li>ad interaction and performance data, and crash and diagnostic data of the ads SDK.</li>
+</ul>
+<p>Zaptask does not give advertisers your automations, saved places, activity log, notification text or screen content. The app uses Google's User Messaging Platform (UMP) to request consent where required and to show a privacy message. When UMP requires a privacy-options entry point, it is shown in Settings. Android's advertising privacy controls (reset or delete your advertising ID, opt out of ads personalization) are available in your device settings. See <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>6. What we do not do</h2>
 <ul>
 <li>We do not sell personal data.</li>
+<li>We do not run analytics or tracking SDKs of our own and do not create user profiles. The only third-party SDK that collects data is the Google advertising SDK described above.</li>
 <li>We do not collect names, emails, phone numbers or any account information (there are no accounts).</li>
 <li>We do not upload your automations, places, logs, contacts or screen content to our servers, because we have none.</li>
 </ul>
 
 <h2>7. Children</h2>
-<p>Zaptask is a general-audience tool and is <strong>not directed to children under 13</strong> (or under 16 where local law sets a higher age). We do not knowingly collect personal information from children.</p>
+<p>Zaptask is a general-audience tool and is <strong>not directed to children under 13</strong> (or under 16 where local law sets a higher age). We do not knowingly collect personal information from children. Ads are limited to a content rating suitable for a general audience.</p>
 
 <h2>8. Your control and your rights</h2>
-<p>You can turn off any permission in Android settings, delete any automation or place in the app, clear the activity log, and remove everything by uninstalling the app. Copies you exported, shared or sent to other services remain with them. If you are in the EEA, UK or Switzerland you may have rights of access, rectification, erasure, restriction, portability and objection. Because we do not hold your data, you can exercise most of them directly in the app. Contact us below with any question.</p>
+<p>You can turn off any permission in Android settings, delete any automation or place in the app, clear the activity log, and remove everything by uninstalling the app. Copies you exported, shared or sent to other services remain with them. Requests about data processed by Google through its ads and Play services can be made through your Google Account (<a href="https://myaccount.google.com/data-and-privacy">Data &amp; privacy</a>). If you are in the EEA, UK or Switzerland you may have rights of access, rectification, erasure, restriction, portability and objection, and to withdraw consent. Because we do not hold your data, you can exercise most of them directly in the app. Contact us below with any question.</p>
 
 <h2>9. Security</h2>
 <p>Processing is local. Secrets are stored encrypted using Android Keystore. Imported automations always start turned off and show what they do, so you can review them before use. No app can guarantee absolute security; keep your phone updated and review automations before you enable them.</p>
